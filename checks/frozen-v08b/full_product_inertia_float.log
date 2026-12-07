@@ -1,0 +1,10 @@
+local signed density min eig -0.02445246878144889 trace 0.9999999999999998
+Local T2prime min eigenvalue -0.013133294620866516 n_neg 1
+Rprod nnz 1024
+T2 global dimension 792
+charge sectors {'(1, 0)': 306, '(2, -1)': 90, '(0, 1)': 306, '(-1, 2)': 90}
+BLOCK (1, 0) dim 306 min eig -0.010658311861955745 max 3.1170929547877417 n_neg 1
+BLOCK (2, -1) dim 90 min eig 0.07845732931062674 max 0.3677968630901558 n_neg 0
+BLOCK (0, 1) dim 306 min eig -0.010658311861955792 max 3.1170929547877426 n_neg 1
+BLOCK (-1, 2) dim 90 min eig 0.07845732931062675 max 0.36779686309015575 n_neg 0
+GATE C FAILURE CONTROL: local T2prime negative, global T2 has negative sectors

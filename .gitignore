@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+checks/fresh-run/
+checks/fresh-*/
+*.egg-info/

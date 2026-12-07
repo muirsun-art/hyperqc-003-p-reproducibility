@@ -1,0 +1,8 @@
+# Known working Python packages used for this bundle, not formal minimum bounds.
+# Frozen run used CPython 3.13.5; a second reviewer ran CPython 3.12.11 with the versions below (NumPy 2.3.5, SciPy 1.17.0, SymPy 1.14.0).
+numpy==2.3.5
+scipy==1.17.0
+sympy==1.14.0
+
+# Transitive dependency pinned from the verified CPython 3.13.5 replay environment.
+mpmath==1.3.0

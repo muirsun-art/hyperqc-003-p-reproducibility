@@ -1,0 +1,9 @@
+P     dim=15 blocks=11 largest= 2 minimum_scaled_LDL_pivot=313
+Q     dim=15 blocks=11 largest= 2 minimum_scaled_LDL_pivot=870727/1901
+G     dim=36 blocks=21 largest= 8 minimum_scaled_LDL_pivot=36303/961
+T1    dim=20 blocks=14 largest= 2 minimum_scaled_LDL_pivot=44409/533
+T2    dim=90 blocks=45 largest=10 minimum_scaled_LDL_pivot=670059/5167
+gamma_min_scaled_pivot 3196
+I_minus_gamma_min_scaled_pivot 1960985/537
+tau 63/2500 c 1689/10000 positive_gap 332721/100000000
+PURE-PYTHON EXACT LOCAL CERTIFICATE: PASS

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper and the immutable commit of this repository."
+title: "HYPERQC-003-P: T2 Fragment-Product Reproducibility Source"
+authors:
+  - family-names: Sun
+    given-names: Zhaolong
+    orcid: "https://orcid.org/0009-0009-3996-1953"
+version: "0.8c"
+repository-code: "https://github.com/muirsun-art/hyperqc-003-p-reproducibility"

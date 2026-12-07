@@ -1,0 +1,4 @@
+3+3 modes; N=2+1; sectors [36, 36, 9, 9]; exact full entries 8100; border entries 288; PASS
+4+3 modes; N=3+2; sectors [60, 57, 18, 12]; exact full entries 21609; border entries 928; PASS
+4+2 modes; N=1+1; sectors [40, 34, 12, 4]; exact full entries 8100; border entries 800; PASS
+COORDINATE_IDENTITIES_EXACT_PASS; no PSD claim for arbitrary test coordinates

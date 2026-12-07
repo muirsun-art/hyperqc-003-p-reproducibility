@@ -1,0 +1,85 @@
+{
+  "all_pass": true,
+  "tests": [
+    {
+      "test": "local_exact",
+      "evidence_type": "exact rational",
+      "source": "code/replay/pure_python_local_certificate.py",
+      "result": "PASS",
+      "returncode": 0,
+      "failure_type": null,
+      "elapsed_seconds": 1.461,
+      "log": "checks/v08b-funding-coi-replay/local_exact.log"
+    },
+    {
+      "test": "self_product_exact",
+      "evidence_type": "exact rational",
+      "source": "code/replay/verify_self_product.py",
+      "result": "PASS",
+      "returncode": 0,
+      "failure_type": null,
+      "elapsed_seconds": 1.021,
+      "log": "checks/v08b-funding-coi-replay/self_product_exact.log"
+    },
+    {
+      "test": "border_schur_exact",
+      "evidence_type": "exact rational",
+      "source": "code/replay/exact_T2prime_inertia_schur.py",
+      "result": "PASS",
+      "returncode": 0,
+      "failure_type": null,
+      "elapsed_seconds": 1.885,
+      "log": "checks/v08b-funding-coi-replay/border_schur_exact.log"
+    },
+    {
+      "test": "complex_coordinate_exact",
+      "evidence_type": "exact rational",
+      "source": "code/replay/verify_coordinates.py",
+      "result": "PASS",
+      "returncode": 0,
+      "failure_type": null,
+      "elapsed_seconds": 3.317,
+      "log": "checks/v08b-funding-coi-replay/complex_coordinate_exact.log"
+    },
+    {
+      "test": "W_coefficient_integer_exact",
+      "evidence_type": "exact integer Fock coefficients",
+      "source": "code/replay/verify_W_coeff.py",
+      "result": "PASS",
+      "returncode": 0,
+      "failure_type": null,
+      "elapsed_seconds": 1.075,
+      "log": "checks/v08b-funding-coi-replay/W_coefficient_integer_exact.log"
+    },
+    {
+      "test": "local_t2prime_scan_float",
+      "evidence_type": "floating point regression",
+      "source": "code/replay/verify_local_t2prime_minima.py",
+      "result": "PASS",
+      "returncode": 0,
+      "failure_type": null,
+      "elapsed_seconds": 1.107,
+      "log": "checks/v08b-funding-coi-replay/local_t2prime_scan_float.log"
+    },
+    {
+      "test": "four_sector_scan_float",
+      "evidence_type": "floating point regression",
+      "source": "code/replay/reproduce_supp_lambda_scan.py",
+      "result": "PASS",
+      "returncode": 0,
+      "failure_type": null,
+      "elapsed_seconds": 1.659,
+      "log": "checks/v08b-funding-coi-replay/four_sector_scan_float.log"
+    },
+    {
+      "test": "full_product_inertia_float",
+      "evidence_type": "floating point regression",
+      "source": "code/replay/full_t2_inertia_raw_witness.py",
+      "result": "PASS",
+      "returncode": 0,
+      "failure_type": null,
+      "elapsed_seconds": 1.959,
+      "log": "checks/v08b-funding-coi-replay/full_product_inertia_float.log"
+    }
+  ]
+}

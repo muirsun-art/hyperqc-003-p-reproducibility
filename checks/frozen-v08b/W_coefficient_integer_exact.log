@@ -1,0 +1,5 @@
+r=2: W implements Nhat*a_i entrywise, 2 cubic generators, PASS
+r=3: W implements Nhat*a_i entrywise, 9 cubic generators, PASS
+r=4: W implements Nhat*a_i entrywise, 24 cubic generators, PASS
+r=5: W implements Nhat*a_i entrywise, 50 cubic generators, PASS
+COEFFICIENT_W_FOCK_CHECK_PASS

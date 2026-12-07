@@ -1,0 +1,5 @@
+Self product A x A: N_A=N_B=3, r_A=r_B=6
+M= [['63/2500', '1689/10000'], ['1689/10000', '1']]
+det= -332721/100000000
+input signed A: trace=1; sharp three electrons; local five constraints verified in previous independent code
+SELF-PRODUCT NEGATIVE T2 EXACT CERTIFICATE: PASS
