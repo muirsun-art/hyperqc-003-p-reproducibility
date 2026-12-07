@@ -27,6 +27,6 @@ python code/run_all.py --mode all --output checks/fresh-run
 - This repository contains the research-side eight Python checks and source data. Its source was developed with substantial generative-AI assistance, disclosed in the manuscript. AI pre-review reports and third-party reviewer scripts are **not** distributed here, nor represented as journal peer review.
 - The proof of the universal product theorem is analytic, not established by the finite tests alone.
 - There is no model-created or modified original experimental dataset; exact rational data arise from reproducible computations on the specified mathematical witness.
-- The author has authorized public access to this repository. A reuse license has not yet been granted; code and generated data licensing are pending a separate author decision. See `LICENSES.md`.
+- The author has authorized public access and granted **MIT** for project-original source code and **CC0 1.0 Universal** for original computation data. See [`LICENSES.md`](LICENSES.md) for exact file scopes and exclusions; third-party works retain their own licenses.
 
 This repository contains the material made available for public inspection and reproducibility. No Zenodo DOI has been assigned. For a fixed version, cite the exact Git commit rather than a moving branch.
